@@ -1,0 +1,10 @@
+# Copy to android/key.properties and fill in after creating an upload keystore.
+# Never commit key.properties or *.jks to git.
+#
+# Create keystore (one-time):
+#   scripts/create_upload_keystore.ps1
+#
+storePassword=YOUR_KEYSTORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=upload
+storeFile=upload-keystore.jks
